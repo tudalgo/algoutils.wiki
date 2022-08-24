@@ -1,0 +1,1 @@
+Die aktuelle Environment-Instanz kann über die `AlgoUtils.getInstance().getEnvironment()` abgerufen werden.
