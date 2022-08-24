@@ -7,3 +7,9 @@ Ein _Stringifier_ transformiert ein gegebenes Object zu einem String oder _null_
 Liefert keiner der Stringifier einen String, wird stattdessen der String von `Objects.toString()` (oder "null") geliefert.
 
 # Context
+
+Ein Objekt von _Context_ enthält Informationen über den Kontext eines Tests. Die Informationen eines Context-Objekts werden bei fehlschlagender Ausführung eines Tests in der Bewertung ausgegeben.
+
+Zum einen ist in einem Context-Objekt das getestete Subjekt festgelegt. Die Angabe kann über ein Stringifier-verträgliches Objekt erfolgen.
+
+Zum anderen sind in einem Context-Objekt _Properties_ festgelegt: Jede Property besteht aus einem _Key_ (String) und einem _Schlüssel_ (beliebiges Stringifier-verträgliches Objekt).
