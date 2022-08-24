@@ -12,4 +12,9 @@ Ein Objekt von _Context_ enthält Informationen über den Kontext eines Tests. D
 
 Zum einen ist in einem Context-Objekt das getestete Subjekt festgelegt. Die Angabe kann über ein Stringifier-verträgliches Objekt erfolgen.
 
-Zum anderen sind in einem Context-Objekt _Properties_ festgelegt: Jede Property besteht aus einem _Key_ (String) und einem _Schlüssel_ (beliebiges Stringifier-verträgliches Objekt).
+Zum anderen sind in einem Context-Objekt _Properties_ festgelegt: Jede Property besteht aus einem _Key_ (String) und einem _Schlüssel_ (beliebiges Stringifier-verträgliches Objekt). Eine Property beschreibt eine Eigenschaft eines konkreten Tests, z.B. die Länge einer Liste, die getestet wurde.
+
+Ein Context kann für beliebig viele Tests verwendet werden. Es wird empfohlen, einen Context je Testklasse oder Testmethode zu erzeugen.
+
+Ein _ContextBuilder_ kann über über die Klassenmethode Assertions2.contextBuilder() abgerufen werden.
+
