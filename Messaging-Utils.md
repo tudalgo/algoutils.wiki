@@ -20,6 +20,12 @@ Ein Context kann für beliebig viele Tests verwendet werden. Es wird empfohlen, 
 
 Ein _ContextBuilder_ kann über über die Klassenmethode Assertions2.contextBuilder() abgerufen werden.
 
+# Tests
+
+Alle Tests, die einen Parameter vom Typ _Callable_-/_ObjectCallable_ erhalten, überprüfen, ob eine CrashException geworfen wird und resultieren in einem entsprechenden Kommentar.
+
+Dieses Verhalten ist aktuell noch nicht implementiert. Es muss aber nicht (mehr) anderweitig überprüft werden, ob eine CrashException geworfen wird.
+
 # Assertions2
 
 In Anlehnung an die Klasse Assertions aus JUnit sind in Klasse Assertions2 Klassenmethoden für Standard-Tests zu finden (z.B. Test auf Objektgleichheit). Jede der Methoden erwartet neben einem eventuellen erwarteten Objekt wahlweise ein aktuales Objekt oder ein Callable-Objekt, welches das aktuale Objekt liefert. Weiter muss immer ein Context sowie ein PreCommentSupplier angegeben werden.
