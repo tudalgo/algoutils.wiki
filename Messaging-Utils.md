@@ -2,6 +2,8 @@
 
 In Anlehnung an die Klasse Assertions aus JUnit sind in Klasse Assertions2 Klassenmethoden für Standard-Tests zu finden (z.B. Test auf Objektgleichheit). Jede der Methoden erwartet neben einem eventuellen erwarteten Objekt wahlweise ein aktuales Objekt oder ein Callable-Objekt, welches das aktuale Objekt liefert. Weiter muss immer ein Context sowie ein PreCommentSupplier angegeben werden.
 
+Bei allen Assertions2-Methoden, die ein Callable-/ObjectCallable-Objekt erhalten, wird automatisch die geforderte Nachricht `not implemented` geliefert, wenn die aufgerufene Methode nicht implementiert ist.
+
 Es besteht die Möglichkeit, eigene Tests nach dem gleichen Schema aufzubauen. Zum Bauen von Tests stehen in Assertions2 folgende Factory-Methoden bereit:
 
 * _testOfCallBuilder()_ liefert einen _TestOfCall.Builder_. Ein Test eines _TestOfCall_ läuft wie folgt ab: Zunächst wird das gegebene _Callable_-Objekt aufgerufen. Danach wird der gegebene _Evaluator_ (_BooleanSupplier_, im Builder festgelegt) aufgerufen. Der Test wird genau dann als erfolgreich gewertet, wenn dieser _true_ liefert.
