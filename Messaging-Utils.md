@@ -40,4 +40,6 @@ Ein _Stringifier_ transformiert ein gegebenes Object zu einem String oder _null_
 
 * ReflectionStringifier: Reflection-Klassen (Class, Field, Method und Parameter) werden in eine geeignete Darstellung umgewandelt.
 
-Liefert keiner der Stringifier einen String, wird stattdessen der String von `Objects.toString()` (oder "null") geliefert.
+Liefert keiner der Stringifier einen String, wird stattdessen der String von `Objects.toString` geliefert.
+
+Der Standard-Stringifier ist in der Regel ausreichend.
